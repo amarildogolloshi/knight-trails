@@ -230,8 +230,8 @@ h1 {
 
 .piece {
   display: grid;
-  width: 40%;
-  height: 40%;
+  width: 72%;
+  height: 72%;
   place-items: center;
   border-radius: 22%;
   color: white;
