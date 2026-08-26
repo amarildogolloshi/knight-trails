@@ -1,0 +1,27 @@
+{
+  "name": "knight-trails",
+  "version": "1.0.0",
+  "description": "A local 2-player or 4-player strategy game made with plain HTML, CSS, and JavaScript.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "deploy": "gh-pages -d public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amarildogolloshi/knight-trails.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/amarildogolloshi/knight-trails/issues"
+  },
+  "homepage": "https://github.com/amarildogolloshi/knight-trails#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "gh-pages": "^6.3.0"
+  }
+}
